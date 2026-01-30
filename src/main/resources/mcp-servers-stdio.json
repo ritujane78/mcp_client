@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "spring-ai-mcp": {
+      "command": "/Users/eazybytes/.sdkman/candidates/java/current/bin/java",
+      "args": [
+        "-jar",
+        "<Absolute path of the server's jar file>"
+      ]
+    },
+    "filesystem": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "<Absolute of a folder named mcp>"
+      ]
+    },
+    "github": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": {}
+      }
+    }
+  }
+}
